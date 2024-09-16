@@ -8,7 +8,9 @@ The general aims of the project:
 * allow for easy export of edited text into standard word processors/typesetters for further/final typesetting (for paper publication),
 * allow online display of editions, both as completed projects and in process.
 
-# User Instructions
+To request a user account, fill out the [registration form](https://openediting.eu/register-account).
+
+# Getting Started
 
 This is a simple introduction to OPEn for first time users. It will help you get started with your first editing Project.
 
