@@ -29,7 +29,7 @@ Below we outline the procedure that we like for p there-processing of witnesses 
 
 The guidelines below include specific instructions for the use of the ‘replace’ function with regular expressions (RegEx). For this, you can use any program whose ‘replace’ functionalities allow the application of RegEx. There are many such programs available.
 
-In each of your witness files individually:
+### In each of your witness files individually:
 
 1. Replace backslashes with vertical bars
 2. Replace double shads with space in between with double shads with no space in between
@@ -48,7 +48,7 @@ Add space after shad and before a’chung
 ``(\|)(') 
 \1 \2``
 
-Run CollateX
+### Run CollateX
 
 Once you have pre-processed your witness files, it’s time to run CollateX on them.
 
@@ -56,12 +56,12 @@ Download CollateX from https://collatex.net/
 
 Run the collatex script with the following arguments:
 
--f json
--t
+`-f json`
+`-t`
 
 The basic command will look like this:
 
-java -jar collatex-tools-1.7.1.jar -f json -t -o [outputfilename.json] [file1.txt] [file2.txt] [file3.txt]…
+`java -jar collatex-tools-1.7.1.jar -f json -t -o [outputfilename.json] [file1.txt] [file2.txt] [file3.txt]…`
 
 Ideally you want to keep your input witness files in the same folder in which you have the CollateX script.
 
