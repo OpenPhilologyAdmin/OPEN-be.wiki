@@ -4,11 +4,11 @@ This is a free, open source web app, developed by the Open Philology project at 
 
 The general aims of the project:
 
-    provide tools for editing multilingual texts,
-    allow for easy export of edited text into standard word processors/typesetters for further/final typesetting (for paper publication),
-    allow online display of editions, both as completed projects and in process.
+* provide tools for editing multilingual texts,
+* allow for easy export of edited text into standard word processors/typesetters for further/final typesetting (for paper publication),
+* allow online display of editions, both as completed projects and in process.
 
-User Instructions
+# User Instructions
 
 This is a simple introduction to OPEn for first time users. It will help you get started with your first editing Project.
 
@@ -31,22 +31,22 @@ The guidelines below include specific instructions for the use of the ‘replace
 
 In each of your witness files individually:
 
-    Replace backslashes with vertical vars
-    Replace double shads with space in between with double shads with no space in between
-    Add space after last letter and before single shad
+1. Replace backslashes with vertical bars
+2. Replace double shads with space in between with double shads with no space in between
+3. Add space after last letter and before single shad
 
- ([a-z])(\|)
-\1 \2
+``([a-z])(\|)
+\1 \2``
 
 Add space after shad and before first letter
 
-(\|)([a-z])
-\1 \2
+``(\|)([a-z])
+\1 \2``
 
 Add space after shad and before a’chung
 
-(\|)(') 
-\1 \2
+``(\|)(') 
+\1 \2``
 
 Run CollateX
 
