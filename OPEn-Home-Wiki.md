@@ -1,3 +1,5 @@
+![OPEn sample](https://github.com/user-attachments/assets/425d72e0-b45e-4022-b1cd-23b28b796975)
+
 Welcome to the GitHub pages of OPEn - the Open Philology Editing Environment.
 
 This is a free, open source web app, the aim of which is to assist scholars in the work of producing scholarly editions of premodern texts, mainly those in Tibetan and Chinese, but with applicability beyond these two linguistic registers. 
