@@ -16,7 +16,7 @@ Questions or comments? Please write Rafal Felbur at rafal.felbur@hcts.uni-heidel
 ***
 
 
-# Getting Started
+###  Getting Started
 
 This is a simple introduction to OPEn for first time users. It will help you get started with your first editing Project.
 
@@ -27,7 +27,8 @@ OPEn was designed to be compatible with CollateX output files. In principle, whi
 If you have a single witness of your text to start with, perhaps in a plain text format, find a way to tokenize that file and convert it into .json.
 
 If you have multiple witness files, we recommend that you collate them using the CollateX script.
-Pre-processing
+
+### Pre-processing your witness text files
 
 But before you run CollateX on your files, we strongly suggest that you pre-process your files by cleaning them up of unwanted signs and by standardizing their format. This will greatly facilitate your editing work later on.
 
@@ -37,7 +38,7 @@ Below we outline the procedure that we like for p there-processing of witnesses 
 
 The guidelines below include specific instructions for the use of the ‘replace’ function with regular expressions (RegEx). For this, you can use any program whose ‘replace’ functionalities allow the application of RegEx. There are many such programs available.
 
-### In each of your witness files individually:
+In each of your witness files individually:
 
 1. Replace backslashes with vertical bars
 2. Replace double shads with space in between with double shads with no space in between
@@ -56,7 +57,7 @@ Add space after shad and before a’chung
 ``(\|)(') 
 \1 \2``
 
-### Run CollateX
+### Runing CollateX on your witness text files
 
 Once you have pre-processed your witness files, it’s time to run CollateX on them.
 
