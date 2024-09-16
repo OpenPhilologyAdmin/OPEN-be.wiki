@@ -10,6 +10,12 @@ The general aims of the app:
 
 To request a user account, fill out the [registration form](https://openediting.eu/register-account).
 
+Questions or comments? Please write Rafal Felbur at rafal.felbur@hcts.uni-heidelberg.de
+
+
+***
+
+
 # Getting Started
 
 This is a simple introduction to OPEn for first time users. It will help you get started with your first editing Project.
