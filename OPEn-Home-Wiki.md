@@ -14,6 +14,8 @@ To request a user account, fill out the [registration form](https://openediting.
 
 Questions or comments? Please write Rafal Felbur at rafal.felbur@hcts.uni-heidelberg.de
 
+![OPEn_Chinese](https://github.com/user-attachments/assets/e4117a36-caf5-407b-b6d7-ceef1a10aeb2)
+
 
 ***
 
