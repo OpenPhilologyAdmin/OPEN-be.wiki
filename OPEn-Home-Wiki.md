@@ -85,7 +85,7 @@ Add witness sigla to json file
 
 But before you can import the json file into OPEn to start your New Project, you need to do open the json file in any text editing program (e.g. Notepad) and manually insert the witness sigla corresponding to the input witness files that you collated in CollateX.
 
-For example, if in the CollateX operation above file1.txt contained the text of the Basgo, the corresponding siglum will be D. If file2.txt was the Derge woodblock print, the siglum will be D. And so on. For sigla of Tibetan canonical collections, we follow the guidelines recommended by Paul Harrison and Helmut Eimer, "Kanjur and Tanjur Sigla: A Proposal for Standardization," in Transmission of the Tibetan Canon: Papers Presented at a Panel of the 7th Seminar of the International Association for Tibetan Studies, Graz 1995, edited by Helmut Eimer (Verlag der Österreichischen Akademie der Wissenschaften, 1997).
+For example, if in the CollateX operation above file1.txt contained the text of the Basgo, the corresponding siglum will be Ba. If file2.txt was the Derge woodblock print, the siglum will be D. And so on. For sigla of Tibetan canonical collections, we follow the guidelines recommended by Paul Harrison and Helmut Eimer, "Kanjur and Tanjur Sigla: A Proposal for Standardization," in Transmission of the Tibetan Canon: Papers Presented at a Panel of the 7th Seminar of the International Association for Tibetan Studies, Graz 1995, edited by Helmut Eimer (Verlag der Österreichischen Akademie der Wissenschaften, 1997).
 
 The result you are aiming at is a .json file that begins with:
 
